@@ -3,11 +3,11 @@ import os
 
 import aws_cdk as cdk
 
-from aws_agent_bedrock_demo.aws_agent_bedrock_demo_stack import AwsAgentBedrockDemoStack
+from aws_agent_bedrock_demo.web_shop_agent_demo_stack import WebShopAgentDemoStack
 
 
 app = cdk.App()
-AwsAgentBedrockDemoStack(app, "AwsAgentBedrockDemoStack",
+WebShopAgentDemoStack(app, "WebShopAgentDemoStack",
     # If you don't specify 'env', this stack will be environment-agnostic.
     # Account/Region-dependent features and context lookups will not work,
     # but a single synthesized template can be deployed anywhere.

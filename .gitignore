@@ -8,3 +8,46 @@ __pycache__
 # CDK asset staging directory
 .cdk.staging
 cdk.out
+
+# Environment and config files
+.env
+.env.local
+*.env
+
+# Test outputs
+response.json
+test-lambda.json
+test-payload.json
+
+# Lambda deployment directory
+lambda-deployment/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# AWS
+.aws/
+*.pem
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*~
